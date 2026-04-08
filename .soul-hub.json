@@ -1,0 +1,19 @@
+{
+  "name": "nano-banana-v2",
+  "type": "cli",
+  "description": "Full Google AI media toolkit — Gemini/Imagen image gen, Veo video gen, Gemini TTS, Lyria music, media understanding. CLI with subcommands.",
+  "stack": {
+    "framework": "python",
+    "language": "python",
+    "database": "none"
+  },
+  "governance": {
+    "focus": ["feature-building"]
+  },
+  "tooling": {
+    "agents": [],
+    "skills": ["/ship"],
+    "mcp": []
+  },
+  "pipelines": []
+}
